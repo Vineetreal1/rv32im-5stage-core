@@ -1,0 +1,29 @@
+# Skip heavy Vivado project folder
+project_Vivado/
+
+# Vivado generated files
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.str
+*.jou
+*.log
+*.pb
+*.dcp
+*.bit
+*.ltx
+.Xil/
+
+# Verilator / Yosys build artifacts
+obj_dir/
+build/
+*.vcd
+*.dot
+*_synth_netlist.v
+
+# OS / Editor files
+.vscode/
+Thumbs.db
+.DS_Store
